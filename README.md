@@ -1,4 +1,4 @@
-### 💻 Languages
+### 💻 Languages.
 
 <p align="left">
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
@@ -21,4 +21,4 @@
 
 ### 💬 Contact Me
 
-[![Discord](https://img.shields.io/badge/Contact%20Me%20on%20Discord-40464F?style=for-the-badge&logo=discord&logoColor=FFFFFF)](https://discord.com/users/665256367233433631)
+[![Discord](https://img.shields.io/badge/Contact%20Me%20on%20Discord-40464F?style=for-the-badge&logo=discord&logoColor=FFFFFF)](https://discord.com/users/665256367233433631) 
